@@ -4,14 +4,17 @@
 # Description
 With the Woodcutter you can do everything that a Stonecutter does, just for wood!<br>
 **Note:** If you're a dark mode enthusiast, you can use the built-in dark mode resource pack.
+<br><br>
 
 # Downloads
 - [CurseForge](https://curseforge.com/minecraft/mc-mods/nemos-woodcutter)
 - [Modrinth](https://modrinth.com/mod/nemos-woodcutter)
+<br><br>
 
 # Requirements
 ## Fabric
 To use this mod, you need the [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
+<br><br>
 
 # Support
 If you need any assistance or have any questions regarding my mod,
