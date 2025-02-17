@@ -21,8 +21,8 @@ I advise you to check out Fabric's documentation to learn how to generate recipe
 ```
 public class CustomWoodcuttingRecipeProvider extends WoodcutterRecipeProvider {
 
-    public CustomWoodcuttingRecipeProvider(RegistryWrapper.WrapperLookup registries, RecipeExporter output) {
-        super(registries, output);
+    public CustomWoodcuttingRecipeProvider(RegistryWrapper.WrapperLookup wrapperLookup, RecipeExporter recipeExporter) {
+        super(wrapperLookup, recipeExporter);
     }
 
     @Override
