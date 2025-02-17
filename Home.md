@@ -8,8 +8,6 @@ With the Woodcutter you can do everything that a Stonecutter does, just for wood
 # Downloads
 - [CurseForge](https://curseforge.com/minecraft/mc-mods/nemos-woodcutter)
 - [Modrinth](https://modrinth.com/mod/nemos-woodcutter)
-<br>
-<br>
 
 # Requirements
 ## Fabric
