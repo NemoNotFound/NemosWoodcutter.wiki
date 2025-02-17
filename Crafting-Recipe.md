@@ -1,1 +1,2 @@
-![crafting-grid](https://github.com/user-attachments/assets/40dc8e88-6868-4c45-a163-cf8b857d6af5)
+To craft the Woodcutter you need three logs/stems and one iron: <br><br>
+![Crafting recipe for the Woodcutter](https://github.com/user-attachments/assets/c00cbf9f-c642-43d3-b635-60777f13d017)
