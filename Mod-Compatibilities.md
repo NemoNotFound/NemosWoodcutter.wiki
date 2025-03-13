@@ -1,5 +1,6 @@
 # How to Add Recipes
-In newer versions (1.21.4+), you can add recipes using **data packs**.  
+In newer versions (**1.21.4+**), you can add recipes using **data packs**. <br>
+View the repository with all recipes **[here](https://github.com/NemoNotFound/NemosWoodcutterRecipes)**. <br>
 Below, you'll find a list of supported mods.  
 
 If you're using an **older version** of Nemo's Woodcutter, some recipes are already included.
